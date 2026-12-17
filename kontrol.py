@@ -6,8 +6,8 @@ from bs4 import BeautifulSoup
 import requests
 
 URL = "https://akademi.diyanet.gov.tr/verification/c82abdff-4133-406c-ac06-b3f4f1c55d9c"
-BOT_TOKEN = os.environ["9202881182:AAGKHSdXktKb4yLEYRZgT6IePVZq4aw48qM"]
-CHAT_ID = os.environ["8168039493"]
+BOT_TOKEN = os.environ["BOT_TOKEN"]
+CHAT_ID = os.environ["CHAT_ID"]
 STATE_FILE = Path("son_durum.json")
 
 HEADERS = {
